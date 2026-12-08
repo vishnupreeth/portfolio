@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vishnu's student developer portfolio">
+  <title>Vishnu | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">V<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#activities">Class Activities</a>
+      <a href="#projects">Projects</a><a href="#odin">The Odin Project</a>
+      <a href="#homework">Homework</a><a href="#ai-project">AI Project</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Vishnu <span>Payyanadan</span></h1>
+        <h2>Computer Science Student <span class="accent">·</span> Aspiring Developer</h2>
+        <p class="intro">I’m a student at Riga Technical University, interested in software development, web technologies and artificial intelligence. I’m learning by building projects and improving my skills step by step.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <div class="socials"><a href="https://github.com/vishnupreeth" target="_blank" rel="noreferrer">GitHub ↗</a><span>·</span><a href="#contact">Email</a></div>
+      </div>
+      <div class="hero-card">
+        <div class="orb"></div>
+        <div class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <pre><span class="pink">const</span> developer = {
+  name: <span class="green">"Vishnu"</span>,
+  location: <span class="green">"Latvia"</span>,
+  interests: [
+    <span class="green">"Web development"</span>,
+    <span class="green">"Programming"</span>,
+    <span class="green">"AI applications"</span>
+  ],
+  mindset: <span class="green">"Always learning"</span>
+};</pre>
+        </div>
+        <p class="floating-tag">✦ Building skills, one project at a time</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="panel"><h3>A little introduction</h3><p>I’m Vishnu, a Computer Science student at Riga Technical University (RTU), Latvia. I enjoy learning how technology works and turning ideas into practical projects.</p><p>This portfolio documents my coursework, practical activities, personal projects and progress as I learn web development and AI technologies.</p></div>
+        <div class="facts">
+          <div class="fact"><span>🎓</span><div><b>Education</b><small>Riga Technical University</small></div></div>
+          <div class="fact"><span>📍</span><div><b>Based in</b><small>Riga, Latvia</small></div></div>
+          <div class="fact"><span>💡</span><div><b>Interests</b><small>Web development · AI · Software</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <p class="eyebrow">MY LEARNING JOURNEY</p><h2 class="section-title">Education</h2>
+      <article class="panel timeline"><span class="timeline-dot"></span><p class="eyebrow">CURRENT STUDIES</p><h3>Riga Technical University (RTU)</h3><p>Computer Science student · Riga, Latvia</p><p class="muted">Add your programme name, study start year and expected graduation year here.</p></article>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p><h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skill-grid">
+        <div class="skill">HTML <small>Learning / coursework</small></div><div class="skill">CSS <small>Learning / coursework</small></div>
+        <div class="skill">JavaScript <small>To be updated</small></div><div class="skill">Java <small>Coursework</small></div>
+        <div class="skill">Python <small>Coursework</small></div><div class="skill">C / C++ <small>Coursework</small></div>
+        <div class="skill">SQL <small>Coursework</small></div><div class="skill">Git & GitHub <small>Learning</small></div>
+      </div>
+      <p class="note">Edit these skill labels to match what you have actually studied and can demonstrate.</p>
+    </section>
+
+    <section class="section" id="activities">
+      <p class="eyebrow">UNIVERSITY WORK</p><h2 class="section-title">Class <span>Activities</span></h2>
+      <div class="panel table-wrap"><table><thead><tr><th>Date</th><th>Subject / Activity</th><th>What I did</th><th>Evidence</th></tr></thead>
+      <tbody><tr><td>Add date</td><td>HTML practical</td><td>Describe the task you completed.</td><td><a href="#contact">Add link</a></td></tr>
+      <tr><td>Add date</td><td>Programming lab</td><td>Describe the task you completed.</td><td><a href="#contact">Add link</a></td></tr>
+      <tr><td>Add date</td><td>Database practical</td><td>Describe the task you completed.</td><td><a href="#contact">Add link</a></td></tr></tbody></table></div>
+      <p class="note">Replace the sample rows with your real practical tasks and dates.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">THINGS I'VE BUILT</p><h2 class="section-title">Past <span>Projects</span></h2>
+      <div class="project-grid">
+        <article class="project panel"><div class="project-icon">⌁</div><p class="eyebrow">ARDUINO · EMBEDDED SYSTEMS</p><h3>Radar / Distance Detection System</h3><p>A coursework project exploring distance measurement with an ultrasonic sensor, servo motor and visual/audio feedback.</p><div class="tags"><span>Arduino</span><span>Ultrasonic sensor</span><span>Servo</span></div><a href="#contact">Add presentation / report ↗</a></article>
+        <article class="project panel"><div class="project-icon">⌘</div><p class="eyebrow">WEB DEVELOPMENT</p><h3>Web Practical Projects</h3><p>Add a description of your HTML and CSS practical work, including screenshots and source-code links.</p><div class="tags"><span>HTML</span><span>CSS</span></div><a href="#contact">Add project files ↗</a></article>
+        <article class="project panel"><div class="project-icon">▤</div><p class="eyebrow">UNIVERSITY COURSEWORK</p><h3>Programming & Database Labs</h3><p>Showcase selected programming, SQL, operating systems or networking assignments.</p><div class="tags"><span>Programming</span><span>SQL</span></div><a href="#contact">Add project files ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="odin">
+      <p class="eyebrow">SELF-DIRECTED LEARNING</p><h2 class="section-title">The Odin <span>Project</span></h2>
+      <p class="section-lead">Use each course card to document your learning notes, practical exercises, presentation and voice recording.</p>
+      <div class="course-grid">
+        <article class="panel course"><span>01</span><h3>Intermediate HTML and CSS</h3><p>Course overview, topics learned and completed practical work.</p><a href="#contact">Add course materials ↗</a></article>
+        <article class="panel course"><span>02</span><h3>Open Course</h3><p>Add the correct course title, overview and practical exercises.</p><a href="#contact">Add course materials ↗</a></article>
+        <article class="panel course"><span>03</span><h3>JavaScript</h3><p>Document JavaScript concepts, exercises and completed projects.</p><a href="#contact">Add course materials ↗</a></article>
+        <article class="panel course"><span>04</span><h3>Advanced HTML and CSS</h3><p>Document advanced topics, practical work and final outcomes.</p><a href="#contact">Add course materials ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="homework">
+      <p class="eyebrow">PRACTICE & ASSIGNMENTS</p><h2 class="section-title">Home<span>work</span></h2>
+      <div class="panel"><p>Add each homework task with its title, short explanation, answer, code and output. You can link to a GitHub folder, PDF, presentation or Google Drive file.</p><div class="homework-row"><b>Homework title</b><span class="muted">Add subject and date</span><a href="#contact">Add answer / code ↗</a></div></div>
+    </section>
+
+    <section class="section" id="ai-project">
+      <p class="eyebrow">IDEA IN DEVELOPMENT</p><h2 class="section-title">AI <span>Project</span></h2>
+      <article class="panel ai-panel"><div class="project-icon">✳</div><div><h3>AI Student Study Companion</h3><p>A proposed assistant that helps students understand uploaded study materials, generate summaries and create practice questions. This is a project idea, not a completed project yet.</p><div class="tags"><span>Python</span><span>LLM</span><span>RAG</span><span>Web app</span></div></div></article>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="panel contact-panel"><h3>Have a project or opportunity?</h3><p>You can find me on GitHub or contact me by email.</p><a class="button primary" href="https://github.com/vishnupreeth" target="_blank" rel="noreferrer">Visit my GitHub ↗</a><p class="note">Add your preferred public email and LinkedIn profile before publishing.</p></div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Vishnu Payyanadan · Built with HTML, CSS & JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
